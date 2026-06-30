@@ -1,0 +1,6 @@
+{
+  "name": "SCAI OS",
+  "description": "Smart Cognitive Artificial Intelligence OS simulator with customizable wake-words, multi-step task planning, screen understanding, and automated privacy and payment protections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
