@@ -1,21 +1,27 @@
+# SCAI - AI Studio Android App
+
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+<img width="1200" height="475" alt="Banner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+**SCAI** is an Android application built using Google AI Studio.
 
-This contains everything you need to run your app locally.
+## 🚀 Features
+- Integrated with Gemini AI
+- Local Android deployment
+- Custom AI interactions
 
-View your app in AI Studio: https://ai.studio/apps/ac727b58-020a-49ba-8877-3a696fe86625
+## 📱 Run Locally
 
-## Run Locally
+**Prerequisites:** [Android Studio](https://developer.android.com/studio)
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+1. Open the project in Android Studio
+2. Create `.env` file and add your `GEMINI_API_KEY`
+3. Remove debug signing config if needed
+4. Build & run on emulator or device
 
+View original app in [AI Studio](https://ai.studio/apps/ac727b58-020a-49ba-8877-3a696fe86625)
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+---
+
+Built by [Srikar Reddy](https://github.com/srikardx)
